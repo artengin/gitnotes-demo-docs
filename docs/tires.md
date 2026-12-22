@@ -1,20 +1,20 @@
-# Tires
+# Шины
 
-A soft tire is slow on asphalt, and the tube is easy to pinch on a curb.
+На спущенной шине тяжелее ехать, а камеру легко пробить о бордюр.
 
-## Pressure
+## Давление
 
-The allowed range is printed on the sidewall. The narrower the tire, the higher the pressure.
+Допустимый диапазон написан на боковине. Чем уже шина, тем больше давление.
 
-![Pressure by tire width](../images/tire-pressure.png)
+![Давление для шин разной ширины](../images/tire-pressure.png)
 
-The chart is a starting point for a rider of about 75 kg. Heavier riders need more air, but never above the maximum on the sidewall.
+На графике примерные значения для велосипедиста весом около 75 кг. Если вы тяжелее, качайте сильнее, но не выше максимума на боковине.
 
-## Punctures
+## Проколы
 
-1. Take the wheel off, let the air out and pull the tube out.
-2. Pump the tube and put it in water: bubbles show the hole.
-3. Sand the spot, spread the glue, let it dry and press the patch on.
-4. Feel the inside of the tire: whatever made the hole may still be there.
+1. Снять колесо, выпустить воздух и вытащить камеру.
+2. Накачать камеру и опустить в воду: дырка там, где пузырьки.
+3. Зачистить место наждачкой, намазать клеем, дать подсохнуть и прижать заплатку.
+4. Ощупать покрышку изнутри: то, что пробило камеру, могло остаться.
 
-Back to the [contents](../README.md).
+Вернуться к [содержанию](../README.md).

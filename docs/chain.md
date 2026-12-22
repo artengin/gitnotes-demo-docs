@@ -1,11 +1,11 @@
-# Chain
+# Цепь
 
-A dirty chain wears out the sprockets, and they cost more than the chain.
+Грязная цепь стачивает звёздочки, а они дороже самой цепи.
 
-1. Wipe the chain with a cloth while turning the pedals backwards.
-2. Put a drop of oil on the roller of each link.
-3. Wait a few minutes and wipe the chain dry. The oil is needed inside the rollers, outside it only collects sand.
+1. Протереть цепь тряпкой, прокручивая педали назад.
+2. Капнуть масло на ролик каждого звена.
+3. Через несколько минут вытереть цепь насухо. Масло нужно внутри роликов, снаружи оно только собирает песок.
 
-Repeat after rain and when the chain starts to squeak.
+Повторять после дождя и когда цепь начинает скрипеть.
 
-Back to the [contents](../README.md).
+Вернуться к [содержанию](../README.md).

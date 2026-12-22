@@ -1,11 +1,11 @@
-# Brakes
+# Тормоза
 
-For rim brakes. The check takes half a minute before a ride.
+Для ободных тормозов. Проверка занимает полминуты перед поездкой.
 
-- The lever touches the handlebar: tighten the cable.
-- The grooves on the pads are gone: replace the pads.
-- The brakes squeal: wipe the rim and check that the pads sit flat.
+- Ручка достаёт до руля: подтянуть трос.
+- Канавки на колодках стёрлись: менять колодки.
+- Тормоза скрипят: протереть обод и проверить, ровно ли прилегают колодки.
 
-While you are at it, look at the [tires](tires.md).
+Заодно посмотрите на [шины](tires.md).
 
-Back to the [contents](../README.md).
+Вернуться к [содержанию](../README.md).

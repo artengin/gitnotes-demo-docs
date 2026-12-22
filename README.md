@@ -1,21 +1,21 @@
-# Bike care
+# Уход за велосипедом
 
-What to check on a city bike and how to fix the most common problems.
+Что проверять на городском велосипеде и как чинить самое частое.
 
-## Contents
+## Содержание
 
-- [Chain](docs/chain.md): cleaning and oil
-- [Tires](docs/tires.md): pressure and punctures
-- [Brakes](docs/brakes.md): cable and pads
+- [Цепь](docs/chain.md): чистка и смазка
+- [Шины](docs/tires.md): давление и проколы
+- [Тормоза](docs/brakes.md): трос и колодки
 
-## Once a week
+## Раз в неделю
 
-| What | How |
+| Что | Как |
 |---|---|
-| Tires | Press with a thumb. If it gives, [pump it up](docs/tires.md#pressure) |
-| Brakes | Squeeze the levers and push the bike: the wheels stay still |
-| Chain | If it is dry or rusty, [clean and oil it](docs/chain.md) |
+| Шины | Надавить пальцем. Если проминается, [подкачать](docs/tires.md#давление) |
+| Тормоза | Сжать ручки, толкнуть велосипед: колёса стоят на месте |
+| Цепь | Если сухая или рыжая, [почистить и смазать](docs/chain.md) |
 
 ---
 
-Demo docs for [Git Notes](https://github.com/artengin/gitnotes.koplugin), a KOReader plugin that brings notes from GitHub to an e-reader. The Russian text is in the `ru` branch. Free to use for any purpose: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+Демонстрационная документация для [Git Notes](https://github.com/artengin/gitnotes.koplugin), плагина KOReader, который скачивает заметки с GitHub на электронную книгу. Английский текст в ветке `main`. Использовать можно без ограничений: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru).
