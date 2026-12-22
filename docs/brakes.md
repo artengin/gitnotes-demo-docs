@@ -1,11 +1,11 @@
 # Brakes
 
-Check the brakes before every ride.
+For rim brakes. The check takes half a minute before a ride.
 
-- Squeeze each lever: it must stop halfway to the handlebar.
-- Look at the pads: replace them when the grooves are gone.
-- Listen: a squeal means dirty rims or worn pads.
+- The lever touches the handlebar: tighten the cable.
+- The grooves on the pads are gone: replace the pads.
+- The brakes squeal: wipe the rim and check that the pads sit flat.
 
-Before a long ride, also check the [tires](tires.md).
+While you are at it, look at the [tires](tires.md).
 
 Back to the [contents](../README.md).

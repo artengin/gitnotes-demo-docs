@@ -1,17 +1,20 @@
 # Tires
 
-Soft tires make the ride slow and get punctures more often.
+A soft tire is slow on asphalt, and the tube is easy to pinch on a curb.
 
 ## Pressure
 
-The right pressure is printed on the side of the tire. Heavier riders need more.
+The allowed range is printed on the sidewall. The narrower the tire, the higher the pressure.
 
-![Tire pressure by tire width](../images/tire-pressure.png)
+![Pressure by tire width](../images/tire-pressure.png)
+
+The chart is a starting point for a rider of about 75 kg. Heavier riders need more air, but never above the maximum on the sidewall.
 
 ## Punctures
 
-1. Take the wheel off and let the rest of the air out.
-2. Pull the tube out and find the hole in a bowl of water.
-3. Glue a patch, wait five minutes, put the tube back.
+1. Take the wheel off, let the air out and pull the tube out.
+2. Pump the tube and put it in water: bubbles show the hole.
+3. Sand the spot, spread the glue, let it dry and press the patch on.
+4. Feel the inside of the tire: whatever made the hole may still be there.
 
 Back to the [contents](../README.md).

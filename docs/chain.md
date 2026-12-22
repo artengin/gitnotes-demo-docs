@@ -1,11 +1,11 @@
 # Chain
 
-A clean chain is quiet and lasts longer.
+A dirty chain wears out the sprockets, and they cost more than the chain.
 
-1. Wipe the chain with a dry cloth while turning the pedals backwards.
-2. Put one drop of oil on each link.
-3. Wait five minutes and wipe off the extra oil.
+1. Wipe the chain with a cloth while turning the pedals backwards.
+2. Put a drop of oil on the roller of each link.
+3. Wait a few minutes and wipe the chain dry. The oil is needed inside the rollers, outside it only collects sand.
 
-Oil it every 200 km, or after a ride in the rain.
+Repeat after rain and when the chain starts to squeak.
 
 Back to the [contents](../README.md).
